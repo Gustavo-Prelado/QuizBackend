@@ -1,5 +1,5 @@
 <?php
-// perguntas.php
+
 $perguntas = [
     [
         "enunciado" => "Qual função PHP é usada para exibir informações na tela?",
